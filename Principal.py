@@ -13,7 +13,7 @@ from MedicamentoConsulta import MedicamentoConsulta
 # Crear objetos
 paciente = Paciente("Ana López", "5551234567")
 medico = Medico("Dr. Carlos Pérez", "Cardiología")
-consulta = Consulta(1, paciente.nombre_paciente, medico.nombre_medico,"7/28/26")
+consulta = Consulta(103, paciente.nombre_paciente, medico.nombre_medico,"7/28/26")
 medicamento = MedicamentoConsulta(1, "Paracetamol", "500 mg")
 
 # Mostrar información
